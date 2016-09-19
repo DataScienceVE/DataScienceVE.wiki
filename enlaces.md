@@ -16,6 +16,7 @@
 * Think Complexity 2 <http://greenteapress.com/wp/think-complexity/>
 * A Course in Machine Learnign <http://ciml.info/> repositorio <https://github.com/hal3/ciml/>
 * Programación probabilística y métodos bayesianos para hackers <http://camdavidsonpilon.github.io/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers/>
+* Libros de Roger Peng (Especialización de Ciencia de Datos en Coursera) en LeanPub <https://leanpub.com/u/rdpeng> 
 
 ## Blogs
 
