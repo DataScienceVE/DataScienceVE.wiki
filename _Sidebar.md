@@ -1,3 +1,4 @@
+[Inicio](home)
 ## Recursos
 - [Guía de Estudio](guia)
 - [Enlaces](enlaces)
