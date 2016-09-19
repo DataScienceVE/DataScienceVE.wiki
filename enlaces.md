@@ -2,7 +2,8 @@
 
 ## Generales
 
-* PyData <http://pydata.org>
+* NumFocus <http://www.numfocus.org> Fundación que promueve el uso de lenguajes de programación de alto nivel, los proyectos de código abierto y la investigación reproducible. Organiza las conferencias PyData.
+* PyData <http://pydata.org> Conferencias que sirven como punto de encuentro de los entusiastas de la Ciencia de Datos.
 * Continuum Analytics <https://www.continuum.io/>
 
 ## Libros
@@ -36,3 +37,6 @@
 * SymPy <http://scipy.org/> Biblioteca para cómputacion simbólica.
 * Requests <http://docs.python-requests.org/> Biblioteca para navegación programática.
 
+# Datos
+
+* Quandl <https://www.quandl.com>
