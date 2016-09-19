@@ -5,11 +5,6 @@
 * PyData <http://pydata.org>
 * Continuum Analytics <https://www.continuum.io/>
 
-## Cursos/Tutoriales
-
-* Minería de Datos Masivos <http://web.stanford.edu/class/cs246/>
-* Machine Learning for Hackers <http://nbviewer.jupyter.org/github/carljv/Will_it_Python/tree/master/MLFH/>
-
 ## Libros
 
 * Lista actualizada de libros de libre acceso en Ciencia de Datos <http://www.wzchen.com/data-science-books/>
