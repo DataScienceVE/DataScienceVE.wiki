@@ -23,6 +23,7 @@
 * Analytics Vidhya <https://www.analyticsvidhya.com>
 * KDNuggets <http://www.kdnuggets.com>
 * Probably Overthinking It <http://allendowney.blogspot.com/>
+* Shane Lynn <http://www.shanelynn.ie/>
 
 ## Herramientas
 * NumPy <http://www.numpy.org/> Arreglos numéricos multidimensionales y operaciones básicas.
