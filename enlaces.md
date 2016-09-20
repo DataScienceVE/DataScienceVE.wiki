@@ -24,6 +24,7 @@
 * KDNuggets <http://www.kdnuggets.com>
 * Probably Overthinking It <http://allendowney.blogspot.com/>
 * Shane Lynn <http://www.shanelynn.ie/>
+* Tutorial sobre TensorFlow en Español <https://nicolasbortolotti.gitbooks.io/tensorflow-documentacion/content/tutoriales.html>
 
 ## Herramientas
 * NumPy <http://www.numpy.org/> Arreglos numéricos multidimensionales y operaciones básicas.
