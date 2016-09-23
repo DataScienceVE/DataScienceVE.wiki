@@ -39,6 +39,7 @@
 * Scrapy <https://scrapy.org/> Framework para extraer datos de la web.
 * SymPy <http://scipy.org/> Biblioteca para cómputacion simbólica.
 * Requests <http://docs.python-requests.org/> Biblioteca para navegación programática.
+* Yhat Rodeo <https://www.yhat.com/products/rodeo> IDE muy similar a Pycharm pero enfocado enteramente a ciencia de datos
 
 # Datos
 
